@@ -1,0 +1,30 @@
+{
+  "title": "A Calibration Benchmark of Tabular Q-Learning and One-Hot DQN on Enumerable Maze Navigation",
+  "description": "A NumPy-only calibration benchmark comparing tabular Q-Learning, one-hot DQN, Double DQN, a linear one-hot Q-network, and a coordinate-input DQN on three deterministic grid-world mazes. Includes 10-seed bootstrap confidence intervals, Welch t-tests, an optimistic-init ablation, a slip-probability sweep, and full reproducibility artifacts.",
+  "creators": [
+    {
+      "name": "Israfeel",
+      "affiliation": "Independent Research"
+    }
+  ],
+  "keywords": [
+    "reinforcement learning",
+    "benchmark",
+    "calibration study",
+    "reproducibility",
+    "tabular Q-learning",
+    "DQN",
+    "Double DQN",
+    "grid world",
+    "evaluation methodology"
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "language": "eng",
+  "communities": [
+    {"identifier": "reproducible-research"}
+  ],
+  "related_identifiers": [],
+  "version": "2.0.0"
+}
