@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+title: >-
+  A Reinforcement Learning Calibration Benchmark of Tabular Q-Learning
+  and One-Hot DQN on Enumerable Maze Navigation
+message: If you use this benchmark, please cite the accompanying paper.
+type: software
+authors:
+  - given-names: Md
+    family-names: Israfeel
+    email: israfeel.us@gmail.com
+    affiliation: >-
+      Department of Electrical and Computer Engineering,
+      University of Central Florida (UCF), Orlando, FL 32816, USA
+date-released: 2026-05-07
+version: 2.1.2
+license: MIT
+url: https://github.com/israfeelmasum/maze-rl-calibration-benchmark
+repository-code: https://github.com/israfeelmasum/maze-rl-calibration-benchmark
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.20075861
+    description: Zenodo archive of this release
+keywords:
+  - reinforcement learning
+  - deep reinforcement learning
+  - DQN
+  - Q-learning
+  - gridworld
+  - maze navigation
+  - benchmark
+  - reproducibility
+  - empirical evaluation
+  - tabular reinforcement learning
+  - calibration study
+abstract: >-
+  A NumPy-only calibration benchmark comparing tabular Q-learning,
+  one-hot DQN, Double DQN, a linear one-hot Q-network, and a
+  coordinate-input DQN on three deterministic grid-world mazes,
+  with bootstrap confidence intervals, Welch t-tests, an
+  optimistic-init ablation, and a slip-probability sweep.
